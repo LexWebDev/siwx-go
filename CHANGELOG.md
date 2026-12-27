@@ -6,6 +6,20 @@ All notable changes to this module are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-27
+
+No code changes.
+
+### Changed
+
+- Updated `go-redis` to 9.24.1, `mr-tron/base58` to 1.3.1, `golang.org/x/crypto` to 0.62.0 and, for
+  tests, `miniredis` to 2.41.0.
+
+### Documentation
+
+- AppKit 2.0 signs `solana:mainnet` in its default Solana messages. The README explains what to change
+  in `Config.Chains` before upgrading. The parser accepts the new messages as they are.
+
 ## [0.2.0] - 2026-10-30
 
 ### Changed
@@ -40,6 +54,7 @@ First release, the Go counterpart of `lexwebdev/laravel-siwx` 0.4.0.
   covered yet.
 - The same test vectors as the PHP package, and a comparison of both parsers on 117 messages.
 
-[Unreleased]: https://github.com/LexWebDev/siwx-go/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/LexWebDev/siwx-go/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/LexWebDev/siwx-go/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/LexWebDev/siwx-go/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/LexWebDev/siwx-go/releases/tag/v0.1.0

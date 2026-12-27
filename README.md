@@ -248,6 +248,11 @@ This module accepts both forms and reports the value as it was signed, so `sessi
 hold either one. Compare against both if you branch on it, and list both in `Config.Chains` if you
 want to accept both.
 
+AppKit 2.0 does this itself in its default SIWX messages and adds a statement on Solana, but a custom
+`createMessage` still receives the genesis hash and still needs the line above. If you rely on the
+defaults and `Config.Chains` holds only the genesis hash, add `solana:mainnet` before
+upgrading AppKit, or every Solana sign-in will be refused with `siwx_unsupported_chain`.
+
 ### One-Click Auth only fires in a single-namespace app
 
 AppKit attempts One-Click Auth (`wc_sessionAuthenticate`, which returns a CACAO and a message
