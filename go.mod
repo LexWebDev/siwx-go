@@ -3,16 +3,16 @@ module github.com/LexWebDev/siwx-go
 go 1.26.0
 
 require (
-	github.com/alicebob/miniredis/v2 v2.40.0
+	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1
-	github.com/mr-tron/base58 v1.3.0
-	github.com/redis/go-redis/v9 v9.23.0
-	golang.org/x/crypto v0.58.0
+	github.com/mr-tron/base58 v1.3.1
+	github.com/redis/go-redis/v9 v9.24.1
+	golang.org/x/crypto v0.62.0
 )
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/yuin/gopher-lua v1.1.1 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
